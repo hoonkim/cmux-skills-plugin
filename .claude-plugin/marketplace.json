@@ -1,6 +1,9 @@
 {
   "name": "hoonkim-plugins",
   "description": "Personal Claude Code plugins by hoonkim",
+  "owner": {
+    "name": "hoonkim"
+  },
   "plugins": [
     {
       "name": "cmux-skills",
