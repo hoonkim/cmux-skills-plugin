@@ -1,0 +1,15 @@
+{
+  "name": "hoonkim-plugins",
+  "description": "Personal Claude Code plugins by hoonkim",
+  "plugins": [
+    {
+      "name": "cmux-skills",
+      "description": "cmux terminal and browser control skills for Claude Code",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "hoonkim"
+      }
+    }
+  ]
+}
